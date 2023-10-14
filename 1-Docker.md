@@ -1,0 +1,1 @@
+This page outlines the functioning of the Docker features implemented.
